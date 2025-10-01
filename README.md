@@ -155,52 +155,7 @@ POST /summarize
 - `400`: Bad Request (invalid URL, no content found)
 - `500`: Internal Server Error (API issues, network problems)
 
-## 🧪 Testing
 
-### Run Test Script
-```bash
-python test_api.py
-```
-
-### Manual Testing with cURL
-```bash
-# Test the health endpoint
-curl http://localhost:8000/
-
-# Test summarization
-curl -X POST "http://localhost:8000/summarize" \
-     -H "Content-Type: application/json" \
-     -d '{"url": "https://en.wikipedia.org/wiki/Artificial_intelligence", "max_length": 100}'
-```
-
-### Testing with Python Requests
-```python
-import requests
-
-response = requests.post(
-    "http://localhost:8000/summarize",
-    json={
-        "url": "https://example.com",
-        "max_length": 150
-    }
-)
-
-print(response.json())
-```
-
-## 📁 Project Structure
-
-```
-fastapi-summarizer/
-├── main.py                 # Main FastAPI application
-├── requirements.txt        # Python dependencies
-├── setup.sh               # Environment setup script
-├── test_api.py            # API testing script
-├── .env                   # Environment variables (create this)
-├── .gitignore            # Git ignore rules
-├── README.md             # This file
-└── __pycache__/          # Python cache (auto-generated)
-```
 
 ## 🤝 Contributing
 
@@ -230,12 +185,6 @@ git push origin feature/your-feature-name
 ```
 
 Then create a Pull Request on GitHub.
-
-### Development Guidelines
-- Write clear, self-documenting code
-- Add appropriate error handling
-- Include type hints where possible
-- Test your changes thoroughly
 
 ## 🐛 Troubleshooting
 
